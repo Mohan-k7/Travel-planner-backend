@@ -1,0 +1,91 @@
+2025-09-02T09:47:15.155+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] c.n.FlightAndHotelBookingApplication     : Starting FlightAndHotelBookingApplication using Java 17.0.12 with PID 24232 (C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\FlightAndHotelModule\target\classes started by Killi MohanKrishna in C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\FlightAndHotelModule)
+2025-09-02T09:47:15.159+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] c.n.FlightAndHotelBookingApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-09-02T09:47:15.208+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-02T09:47:15.208+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-02T09:47:16.165+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-02T09:47:16.304+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 132 ms. Found 6 JPA repository interfaces.
+2025-09-02T09:47:16.609+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=38d6cc1e-5002-32c7-bbfe-cf3b846960b5
+2025-09-02T09:47:17.272+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8100 (http)
+2025-09-02T09:47:17.282+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-02T09:47:17.282+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-09-02T09:47:17.333+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-02T09:47:17.334+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2125 ms
+2025-09-02T09:47:17.591+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-02T09:47:17.643+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-09-02T09:47:17.687+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-02T09:47:17.929+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-02T09:47:17.961+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-02T09:47:18.209+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@fcf989c
+2025-09-02T09:47:18.211+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-02T09:47:18.277+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-02T09:47:19.202+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-02T09:47:19.307+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-02T09:47:19.897+05:30  WARN 24232 --- [FlightAndHotelBooking] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-02T09:47:19.992+05:30  WARN 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-02T09:47:20.155+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'UserAuthentication' URL not provided. Will try picking an instance via load-balancing.
+2025-09-02T09:47:20.242+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PaymentService' URL not provided. Will try picking an instance via load-balancing.
+2025-09-02T09:47:20.835+05:30  WARN 24232 --- [FlightAndHotelBooking] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3bcb0370-b2c4-4e29-b302-0832a5551ee8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-02T09:47:20.845+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-09-02T09:47:21.895+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-02T09:47:21.958+05:30  WARN 24232 --- [FlightAndHotelBooking] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-02T09:47:22.031+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-02T09:47:22.054+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-02T09:47:22.059+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T09:47:22.067+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-02T09:47:22.067+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-02T09:47:22.067+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-02T09:47:22.067+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-02T09:47:22.067+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-02T09:47:22.068+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-02T09:47:22.068+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-02T09:47:22.403+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-02T09:47:22.405+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-02T09:47:22.406+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-02T09:47:22.409+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756786642408 with initial instances count: 2
+2025-09-02T09:47:22.423+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application FLIGHTANDHOTELBOOKING with eureka with status UP
+2025-09-02T09:47:22.424+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756786642424, current=UP, previous=STARTING]
+2025-09-02T09:47:22.425+05:30  INFO 24232 --- [FlightAndHotelBooking] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FLIGHTANDHOTELBOOKING/DESKTOP-CLO8A40:FlightAndHotelBooking:8100: registering service...
+2025-09-02T09:47:22.443+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8100 (http) with context path '/'
+2025-09-02T09:47:22.444+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8100
+2025-09-02T09:47:22.463+05:30  INFO 24232 --- [FlightAndHotelBooking] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FLIGHTANDHOTELBOOKING/DESKTOP-CLO8A40:FlightAndHotelBooking:8100 - registration status: 204
+2025-09-02T09:47:22.541+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] c.n.FlightAndHotelBookingApplication     : Started FlightAndHotelBookingApplication in 7.918 seconds (process running for 8.663)
+2025-09-02T09:47:22.551+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.nomads.DataSeeder                    : Starting Hotel Module Seed Data generation...
+2025-09-02T09:47:22.889+05:30  INFO 24232 --- [FlightAndHotelBooking] [restartedMain] com.nomads.DataSeeder                    : Seed Data generation completed
+2025-09-02T09:48:54.445+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02T09:48:54.446+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-02T09:48:54.451+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-09-02T09:51:29.802+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-5] com.nomads.service.HotelService          : Fetched the hotels succesfully for the given location
+2025-09-02T09:51:31.325+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-9] com.nomads.service.HotelService          : rooms fetched successfully
+2025-09-02T09:51:35.635+05:30  INFO 24232 --- [FlightAndHotelBooking] [http-nio-8100-exec-7] com.nomads.service.HotelService          : The booking has been created successfully
+2025-09-02T09:52:22.082+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T09:57:22.089+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:02:22.099+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:07:22.103+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:12:22.106+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:17:22.123+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:22:22.135+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:27:22.150+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:32:22.155+05:30  INFO 24232 --- [FlightAndHotelBooking] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:32:27.554+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-02T10:32:27.561+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application FLIGHTANDHOTELBOOKING with eureka with status DOWN
+2025-09-02T10:32:27.562+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756789347562, current=DOWN, previous=UP]
+2025-09-02T10:32:27.563+05:30  INFO 24232 --- [FlightAndHotelBooking] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FLIGHTANDHOTELBOOKING/DESKTOP-CLO8A40:FlightAndHotelBooking:8100: registering service...
+2025-09-02T10:32:27.576+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02T10:32:27.580+05:30  INFO 24232 --- [FlightAndHotelBooking] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_FLIGHTANDHOTELBOOKING/DESKTOP-CLO8A40:FlightAndHotelBooking:8100 - registration status: 204
+2025-09-02T10:32:27.627+05:30  INFO 24232 --- [FlightAndHotelBooking] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-02T10:32:27.646+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-02T10:32:27.654+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-02T10:32:27.662+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-02T10:32:27.663+05:30  INFO 24232 --- [FlightAndHotelBooking] [RMI TCP Connection(53)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...

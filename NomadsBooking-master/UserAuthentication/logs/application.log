@@ -1,0 +1,65 @@
+2025-09-02T09:46:22.005+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] c.nomads.UserAuthenticationApplication   : Starting UserAuthenticationApplication using Java 17.0.12 with PID 10052 (C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\UserAuthentication\target\classes started by Killi MohanKrishna in C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\UserAuthentication)
+2025-09-02T09:46:22.011+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] c.nomads.UserAuthenticationApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-02T09:46:25.706+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-02T09:46:26.115+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@185e7d5c
+2025-09-02T09:46:26.118+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-02T09:46:28.069+05:30  WARN 10052 --- [UserAuthentication] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-02T09:46:29.219+05:30  WARN 10052 --- [UserAuthentication] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 82f35eee-af5b-49eb-b847-0c03960ebc9f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-02T09:46:30.352+05:30  WARN 10052 --- [UserAuthentication] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-02T09:46:30.617+05:30  WARN 10052 --- [UserAuthentication] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-02T09:46:30.786+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-02T09:46:30.790+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T09:46:30.798+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-02T09:46:30.798+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-02T09:46:30.798+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-02T09:46:30.799+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-02T09:46:30.799+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-02T09:46:30.799+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-02T09:46:30.799+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-02T09:46:31.322+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-02T09:46:31.323+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-02T09:46:31.326+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-02T09:46:31.328+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756786591327 with initial instances count: 0
+2025-09-02T09:46:31.340+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756786591340, current=UP, previous=STARTING]
+2025-09-02T09:46:31.342+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USERAUTHENTICATION/DESKTOP-CLO8A40:UserAuthentication:8090: registering service...
+2025-09-02T09:46:31.463+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USERAUTHENTICATION/DESKTOP-CLO8A40:UserAuthentication:8090 - registration status: 204
+2025-09-02T09:46:31.493+05:30  INFO 10052 --- [UserAuthentication] [restartedMain] c.nomads.UserAuthenticationApplication   : Started UserAuthenticationApplication in 10.113 seconds (process running for 10.954)
+2025-09-02T09:47:01.337+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-02T09:47:01.337+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-02T09:47:01.338+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-02T09:47:01.338+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-02T09:47:01.338+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-02T09:47:01.338+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-09-02T09:47:01.338+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-02T09:47:01.364+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-02T09:48:48.624+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-2] com.nomads.service.AuthService           : User login succesfully and token is generated succesfully
+2025-09-02T09:49:16.912+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-1] com.nomads.service.AuthService           : user was not able to login due to invalid credentials
+2025-09-02T09:49:16.917+05:30  WARN 10052 --- [UserAuthentication] [http-nio-8090-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.nomads.exception.InvalidUserCredentialsException: Invalid User Credentials! Please check your username and password ]
+2025-09-02T09:49:27.022+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-3] com.nomads.service.AuthService           : user was not able to login due to invalid credentials
+2025-09-02T09:49:27.024+05:30  WARN 10052 --- [UserAuthentication] [http-nio-8090-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.nomads.exception.InvalidUserCredentialsException: Invalid User Credentials! Please check your username and password ]
+2025-09-02T09:49:44.988+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-4] com.nomads.service.AuthService           : agent was not able to login due to invalid credentials
+2025-09-02T09:49:44.991+05:30  WARN 10052 --- [UserAuthentication] [http-nio-8090-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.nomads.exception.InvalidAgentCredentialsException: Invalid Agent Credentials! Please check your username and password ]
+2025-09-02T09:49:53.891+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-5] com.nomads.service.AuthService           : Agent login successfull and token generated succesfully
+2025-09-02T09:50:24.388+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-8] com.nomads.service.AuthService           : Agent login successfull and token generated succesfully
+2025-09-02T09:50:50.092+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-9] com.nomads.service.AuthService           : Agent login successfull and token generated succesfully
+2025-09-02T09:51:26.230+05:30  INFO 10052 --- [UserAuthentication] [http-nio-8090-exec-2] com.nomads.service.AuthService           : User login succesfully and token is generated succesfully
+2025-09-02T09:51:30.809+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T09:56:30.826+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:01:30.837+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:06:30.848+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:11:30.854+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:16:30.862+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:21:30.872+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:26:30.885+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:31:30.893+05:30  INFO 10052 --- [UserAuthentication] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-02T10:32:28.755+05:30  INFO 10052 --- [UserAuthentication] [RMI TCP Connection(57)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756789348755, current=DOWN, previous=UP]
+2025-09-02T10:32:28.756+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USERAUTHENTICATION/DESKTOP-CLO8A40:UserAuthentication:8090: registering service...
+2025-09-02T10:32:28.776+05:30  INFO 10052 --- [UserAuthentication] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USERAUTHENTICATION/DESKTOP-CLO8A40:UserAuthentication:8090 - registration status: 204
+2025-09-02T10:32:28.875+05:30  INFO 10052 --- [UserAuthentication] [RMI TCP Connection(57)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-02T10:32:28.884+05:30  INFO 10052 --- [UserAuthentication] [RMI TCP Connection(57)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-02T10:32:28.886+05:30  INFO 10052 --- [UserAuthentication] [RMI TCP Connection(57)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...

@@ -1,0 +1,117 @@
+2025-09-02 09:46:44.523 [restartedMain] INFO  com.nomad.PaymentServiceApplication - Starting PaymentServiceApplication using Java 17.0.12 with PID 17592 (C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\PaymentService\target\classes started by Killi MohanKrishna in C:\Users\Killi MohanKrishna\NomadsBooking-master\NomadsBooking-master\PaymentService)
+2025-09-02 09:46:44.528 [restartedMain] DEBUG com.nomad.PaymentServiceApplication - Running with Spring Boot v3.5.0, Spring v6.2.7
+2025-09-02 09:46:44.529 [restartedMain] INFO  com.nomad.PaymentServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-02 09:46:44.579 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-02 09:46:44.582 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-02 09:46:45.798 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-02 09:46:45.920 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 2 JPA repository interfaces.
+2025-09-02 09:46:46.248 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=64ad00cd-d27e-329f-83b1-417d8c37758a
+2025-09-02 09:46:46.965 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8083 (http)
+2025-09-02 09:46:46.975 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-02 09:46:46.976 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-09-02 09:46:47.035 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-02 09:46:47.036 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2452 ms
+2025-09-02 09:46:47.366 [restartedMain] DEBUG com.nomad.security.JwtFilter - Filter 'jwtFilter' configured for use
+2025-09-02 09:46:47.531 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-02 09:46:47.574 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-09-02 09:46:47.602 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-09-02 09:46:47.803 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-02 09:46:47.828 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-02 09:46:47.954 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@26ccefe5
+2025-09-02 09:46:47.960 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-02 09:46:48.031 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-02 09:46:48.747 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-02 09:46:48.804 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-02 09:46:49.434 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-02 09:46:49.541 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-09-02 09:46:49.674 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'FlightAndHotelBooking' URL not provided. Will try picking an instance via load-balancing.
+2025-09-02 09:46:50.563 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-09-02 09:46:50.611 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 0dc42acd-3042-4a85-80fe-3f831e801687
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-09-02 09:46:50.621 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-09-02 09:46:51.611 [restartedMain] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-09-02 09:46:51.675 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-02 09:46:51.798 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-09-02 09:46:51.823 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-09-02 09:46:51.827 [restartedMain] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-02 09:46:51.835 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-09-02 09:46:51.836 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-02 09:46:52.268 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-02 09:46:52.269 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-09-02 09:46:52.273 [restartedMain] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-02 09:46:52.276 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1756786612275 with initial instances count: 0
+2025-09-02 09:46:52.291 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application PAYMENTSERVICE with eureka with status UP
+2025-09-02 09:46:52.292 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1756786612292, current=UP, previous=STARTING]
+2025-09-02 09:46:52.295 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENTSERVICE/DESKTOP-CLO8A40:PaymentService:8083: registering service...
+2025-09-02 09:46:52.319 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8083 (http) with context path '/'
+2025-09-02 09:46:52.321 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8083
+2025-09-02 09:46:52.347 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENTSERVICE/DESKTOP-CLO8A40:PaymentService:8083 - registration status: 204
+2025-09-02 09:46:52.440 [restartedMain] INFO  com.nomad.PaymentServiceApplication - Started PaymentServiceApplication in 9.765 seconds (process running for 10.5)
+2025-09-02 09:46:52.735 [RMI TCP Connection(9)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-02 09:46:52.735 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-02 09:46:52.738 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-09-02 09:47:22.270 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-09-02 09:47:22.270 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-09-02 09:47:22.270 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-09-02 09:47:22.270 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-09-02 09:47:22.271 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-09-02 09:47:22.271 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2025-09-02 09:47:22.271 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-09-02 09:47:22.302 [DiscoveryClient-CacheRefreshExecutor-%d] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-09-02 09:48:59.170 [http-nio-8083-exec-1] INFO  c.nomad.controller.InvoiceController - Received request to generate invoice for booking ID: 6 and payment ID: 7
+2025-09-02 09:48:59.180 [http-nio-8083-exec-1] INFO  c.n.s.i.InvoiceServiceImpl - Attempting to generate invoice for booking ID: 6 and payment ID: 7
+2025-09-02 09:48:59.346 [http-nio-8083-exec-1] INFO  c.n.s.i.InvoiceServiceImpl - Invoice generated successfully with ID: 10 for booking ID: 6
+2025-09-02 09:48:59.402 [http-nio-8083-exec-4] INFO  c.nomad.controller.InvoiceController - Received request to download PDF for invoice ID: INV-1756786739230
+2025-09-02 09:48:59.410 [http-nio-8083-exec-4] INFO  c.n.s.i.InvoiceServiceImpl - Attempting to generate PDF for invoice ID: INV-1756786739230
+2025-09-02 09:48:59.738 [http-nio-8083-exec-4] INFO  c.n.s.i.InvoiceServiceImpl - PDF content generated for invoice ID: 10
+2025-09-02 09:51:35.596 [http-nio-8083-exec-7] INFO  c.nomad.controller.PaymentController - Received request to initiate payment for booking ID: 40 
+2025-09-02 09:51:35.597 [http-nio-8083-exec-7] INFO  c.n.s.i.PaymentServiceImpl - Initiating payment for booking ID: 40
+2025-09-02 09:51:35.616 [http-nio-8083-exec-7] INFO  c.n.s.i.PaymentServiceImpl - Payment initiated successfully with ID: 33 for booking ID: 40
+2025-09-02 09:51:42.105 [http-nio-8083-exec-8] INFO  c.nomad.controller.PaymentController - Received request to finalize UPI payment ID: 33
+2025-09-02 09:51:42.106 [http-nio-8083-exec-8] INFO  c.n.s.i.PaymentServiceImpl - Attempting to finalize UPI payment ID: 33
+2025-09-02 09:51:42.114 [http-nio-8083-exec-8] INFO  c.n.s.i.PaymentServiceImpl - Processing UPI payment for UPI ID: fail@upi
+2025-09-02 09:51:42.114 [http-nio-8083-exec-8] ERROR c.n.s.i.PaymentServiceImpl - Payment finalization failed for payment ID 33: Simulated UPI payment failure.
+2025-09-02 09:51:42.124 [http-nio-8083-exec-8] ERROR c.n.exception.GlobalExceptionHandler - PaymentProcessingException: Simulated UPI payment failure.
+2025-09-02 09:51:42.128 [http-nio-8083-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.nomad.exception.PaymentProcessingException: Simulated UPI payment failure.]
+2025-09-02 09:51:51.844 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 09:51:55.909 [http-nio-8083-exec-6] INFO  c.nomad.controller.PaymentController - Received request to finalize UPI payment ID: 33
+2025-09-02 09:51:55.911 [http-nio-8083-exec-6] INFO  c.n.s.i.PaymentServiceImpl - Attempting to finalize UPI payment ID: 33
+2025-09-02 09:51:55.914 [http-nio-8083-exec-6] INFO  c.n.s.i.PaymentServiceImpl - Processing UPI payment for UPI ID: mk@upi
+2025-09-02 09:51:55.914 [http-nio-8083-exec-6] INFO  c.n.s.i.PaymentServiceImpl - Payment gateway processing successful for payment ID: 33
+2025-09-02 09:51:55.917 [http-nio-8083-exec-6] INFO  c.n.s.i.PaymentServiceImpl - Payment record ID: 33 status updated to SUCCESS.
+2025-09-02 09:51:56.109 [http-nio-8083-exec-6] INFO  c.n.s.i.PaymentServiceImpl - Booking ID: 40 status updated to COMPLETED.
+2025-09-02 09:56:51.849 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:01:51.859 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:06:51.867 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:11:51.882 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:16:51.893 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:21:51.898 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:26:51.911 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:31:51.925 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-09-02 10:32:28.421 [RMI TCP Connection(58)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-09-02 10:32:28.430 [RMI TCP Connection(58)-127.0.0.1] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application PAYMENTSERVICE with eureka with status DOWN
+2025-09-02 10:32:28.431 [RMI TCP Connection(58)-127.0.0.1] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1756789348431, current=DOWN, previous=UP]
+2025-09-02 10:32:28.432 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENTSERVICE/DESKTOP-CLO8A40:PaymentService:8083: registering service...
+2025-09-02 10:32:28.459 [RMI TCP Connection(58)-127.0.0.1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-02 10:32:28.462 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENTSERVICE/DESKTOP-CLO8A40:PaymentService:8083 - registration status: 204
+2025-09-02 10:32:28.526 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-02 10:32:28.551 [RMI TCP Connection(58)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-02 10:32:28.562 [RMI TCP Connection(58)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-09-02 10:32:28.566 [RMI TCP Connection(58)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-09-02 10:32:28.568 [RMI TCP Connection(58)-127.0.0.1] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
